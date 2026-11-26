@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  overflow-x: hidden;
+}
+
+header {
+    background-color: #E23D28;
+    color: #FFF8E7;
+    padding: 0.5rem;
+    font-weight: 600;
+}
+
+#cards-container {
+  margin-top: 100px;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 2px solid black;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  width: 30%;
+}
+
+#catalog-title {
+  padding-left: 10px;
+}
+
+.category-chip {
+  border-radius: 100px;
+  border: 2px solid #FFF8E7;
+  background-color: #E23D28;
+  color:#FFF8E7;
+  padding: 10px;
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  transition: all, 0.2s;
+}
+.category-chip:hover {
+  cursor: pointer;
+  border: 2px solid #E23D28;
+  background-color: #FFF8E7;
+  color: #E23D28;
+  padding: 10.5px;
+}
