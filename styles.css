@@ -32,6 +32,9 @@ header {
   flex-direction: column;
   padding: 10px;
   width: 30%;
+  background-image: url(stars-bg.png);
+  background-size: 80%;
+  height: auto;
 }
 
 #catalog-title {
@@ -56,4 +59,24 @@ header {
   background-color: #FFF8E7;
   color: #E23D28;
   padding: 10.5px;
+}
+.color-container {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+.color-point {
+  padding: 10px;
+  border-radius: 100px;
+  border: 2px solid black;
+  transition: all 0.2s;
+}
+.color-point:hover {
+  padding: 11px;
+  cursor: pointer;
+}
+.card svg {
+  align-self: center;
+  width: 40%;
+  height: 40%;
 }
