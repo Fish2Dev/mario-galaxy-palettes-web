@@ -9,7 +9,7 @@ body {
 }
 
 header {
-    background-color: #E23D28;
+    background-image: linear-gradient(to right, #7a6bbd , #5c4a98, #42317a);
     color: #FFF8E7;
     padding: 0.5rem;
     font-weight: 600;
@@ -44,7 +44,7 @@ header {
 .category-chip {
   border-radius: 100px;
   border: 2px solid #FFF8E7;
-  background-color: #E23D28;
+  background-image: linear-gradient(to right, #7a6bbd);
   color:#FFF8E7;
   padding: 10px;
   font-family: "Agrave Pro", cursive;
@@ -55,9 +55,9 @@ header {
 }
 .category-chip:hover {
   cursor: pointer;
-  border: 2px solid #E23D28;
-  background-color: #FFF8E7;
-  color: #E23D28;
+  border: 2px solid #7a6bbd;
+  background-image: linear-gradient(to right, #FFF8E7);
+  color: #7a6bbd;
   padding: 10.5px;
 }
 .color-container {
