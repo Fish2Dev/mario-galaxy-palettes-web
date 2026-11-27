@@ -12,11 +12,29 @@ header {
     background-image: linear-gradient(to right, #7a6bbd , #5c4a98, #42317a);
     color: #FFF8E7;
     padding: 0.5rem;
-    font-weight: 600;
+    padding: 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
 }
-
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#nav-container {
+  display: flex;
+  gap: 2em;
+}
+#nav-container svg {
+  transition: all 0.2s;
+}
+#nav-container svg:hover {
+  cursor: pointer;
+  width: 34px;
+  height: 34px;
+}
 #cards-container {
-  margin-top: 100px;
+  margin-top: 2rem;
   height: 100vh;
   width: 100vw;
   display: flex;
@@ -38,9 +56,11 @@ header {
 }
 
 #catalog-title {
-  padding-left: 10px;
+  margin-left: 10px;
 }
-
+#category-container {
+  margin-left: 10px;
+}
 .category-chip {
   border-radius: 100px;
   border: 2px solid #FFF8E7;
@@ -79,4 +99,18 @@ header {
   align-self: center;
   width: 40%;
   height: 40%;
+}
+.tag-container {
+  display: flex;
+  justify-content: start;
+  gap: 1em;
+}
+.tags {
+  padding: 10px;
+  color:#FFF8E7;
+  border-radius: 100px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
 }

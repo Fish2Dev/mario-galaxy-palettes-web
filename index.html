@@ -3,16 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Super Mario Galaxy Color Palettes</title>
+    <title>Characters</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!--
+    FEATURES/PAGES TO ADD:
+    - Make categories by grouping characters like classic, boss, etc. and make the category chips a navigation feature that takes the user to that heaidng with the characters
+    - Have a page dedicated to characters
+    - Have a page dedicated to items
+    - Have a page dedicated to duos
+    - Have a page on where to watch the movie
+    -->
+    <!--
+    List of characters:
+    Mario, Luigi, Peach, Rosalina, Bowser, Bowser Jr, Yoshi, Daisy, Birdo, Megaleg, Dry Bowser, R.O.B., T-rex, Toad,
+    General Toad, Honey Queen, Fox McCloud, Francis, Spike, Ukiki, Kamek, Lumalee, Wart, Bom-omb, Donkey Kong, Ruined Dragon
+
+    List of items:
+    ? Block, Coin, Drill Mushroom, Tiny Mushroom, 1 Up Mushroom, Fire Flower, Super Mushroom, Ice Flower
+    Poison Mushroom, Super Star, Super Bell, Super Leaf, Frog Suit, Penguin Suit, Red Star
+    -->
     <header>
         <nav>
-            <h3>Super Mario Galaxy Color Palettes</h3>
+            <h3 style="font-weight: 800;">Super Mario Galaxy Color Palettes</h3>
+            <div id="nav-container">
+                <a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user preview-icon"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+                <a href="items.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box preview-icon"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></a>
+                <a href="duos.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users preview-icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></a>
+                <a href="watch.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clapperboard preview-icon"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg></a>
+            </div>
         </nav>
     </header>
     <h1 id="catalog-title">Characters Catalog</h1>
@@ -23,46 +46,17 @@
         <button class="category-chip">Category 4</button>
         <button class="category-chip">Category 5</button>
     </div>
+    <p style="margin-left: 10px;">Browse through our selection of characters, click on a color you like to copy it's hex code.</p>
+    <!-- Start Of A Card-->
     <div id="cards-container">
         <div class="card">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cap preview-icon"><path d="M11.04 4.017a12 12 0 00-2.631 11.101"/><path d="M5 16c3.298 0 6-3 10-3a8 8 0 016.81 3.799 1.33 1.33 0 01.19.701.5.5 0 01-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.496"/></svg>
             <h2>Mario</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
-            <div class="color-container">
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
+            <div class="tag-container">
+            <p class="tags" style="background-color: red;">#Tag1</p>
+            <p class="tags" style="background-color: red;">#Tag2</p>
+            <p class="tags" style="background-color: red;">#Tag3</p>
             </div>
-        </div>
-        <div class="card">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="green" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cap preview-icon"><path d="M11.04 4.017a12 12 0 00-2.631 11.101"/><path d="M5 16c3.298 0 6-3 10-3a8 8 0 016.81 3.799 1.33 1.33 0 01.19.701.5.5 0 01-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.496"/></svg>
-            <h2>Luigi</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
-            <div class="color-container">
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-            </div>
-        </div>
-        <div class="card">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="pink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown preview-icon"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
-            <h2>Peach</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
-            <div class="color-container">
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-                <button class="color-point"></button>
-            </div>
-        </div>
-        <div class="card">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#41dc8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-egg preview-icon"><path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12"/></svg>
-            <h2>Yoshi</h2>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
             <div class="color-container">
                 <button class="color-point"></button>
@@ -74,5 +68,6 @@
         </div>
         
     </div>
+    <!-- End Of A Card-->
 </body>
 </html>
