@@ -1,0 +1,9 @@
+# 🍄🏰⭐ The Super Mario Galaxy Color Palette Website
+> ⚠️ Me & this project are not affiliated with Nintendo, The Super Mario Galaxy Movie, or any of its directors or producers. This project is purely a fan-based
+> project for the Hack Club YSWS Tickets Program. All rights belong to their respective owners. No copyright or trademark breaches are intended.
+
+## About
+This website is a free tool to find color palettes for all your favorite things present in The Super Mario Galaxy Movie. This includes characters, items, and duos.
+
+## Go check it out!
+Check it out at [insert website here]
