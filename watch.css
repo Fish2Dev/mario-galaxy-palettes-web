@@ -6,6 +6,7 @@ body {
   font-weight: 400;
   font-style: normal;
   overflow-x: hidden;
+  background-color: black;
 }
 
 header {
@@ -40,40 +41,40 @@ a {
 #banner {
   display: inline-block;
   width: 100vw;
+  z-index: -1;
 }
 #banner img {
   display: block;
   width: 100%;
   height: 50vh;
-  box-shadow: inset 0px 0px 50px 10px black;
   object-fit: cover;
-  border: 2px solid #7a6bbd;
+  filter: brightness(70%);
   border-bottom-left-radius: 20px;
   border-bottom-right-radius: 20px;
 }
 #watch-btn-c {
-  display: inline-flex;
+  display: flex;
+  flex-direction: column;
   border-radius: 10px;
   transition: all 0.2s;
-  border: 2px solid #7a6bbd; 
   background-clip: padding-box;
-}
-#watch-btn-c:hover {
-  box-shadow: 0px 0px 50px 5px #7a6bbd;
+  gap: 10px;
 }
 .watch-btn {
   border-radius: 20px;
   border: 2px solid #FFF8E7;
-  background-image: linear-gradient(to right, #7a6bbd);
-  color:#FFF8E7;
+  background-color: rgba(214, 180, 252, 0.1);
+  color: #FFF8E7;
   padding: 20px;
   font-family: "Agrave Pro", cursive;
   font-optical-sizing: auto;
   font-weight: 600;
   font-style: normal;
   transition: all, 0.2s;
+  font-size: 1em;
 }
 .watch-btn:hover {
+  box-shadow: 0px 0px 50px 5px #7a6bbd;
   cursor: pointer;
   border: 2px solid #7a6bbd;
   background-image: linear-gradient(to right, #FFF8E7);
