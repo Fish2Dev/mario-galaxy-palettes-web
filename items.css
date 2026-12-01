@@ -77,28 +77,6 @@ nav {
 #catalog-title {
   margin-left: 10px;
 }
-#category-container {
-  margin-left: 10px;
-}
-.category-chip {
-  border-radius: 100px;
-  border: 2px solid #FFF8E7;
-  background-image: linear-gradient(to right, #7a6bbd);
-  color:#FFF8E7;
-  padding: 10px;
-  font-family: "Agrave Pro", cursive;
-  font-optical-sizing: auto;
-  font-weight: 600;
-  font-style: normal;
-  transition: all, 0.2s;
-}
-.category-chip:hover {
-  cursor: pointer;
-  border: 2px solid #7a6bbd;
-  background-image: linear-gradient(to right, #FFF8E7);
-  color: #7a6bbd;
-  padding: 10.5px;
-}
 .color-container {
   display: flex;
   gap: 1em;

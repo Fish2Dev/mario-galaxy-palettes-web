@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duos</title>
+    <link rel="stylesheet" href="duos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--
+    FEATURES/PAGES TO ADD:
+    - Make categories by grouping characters like classic, boss, etc. and make the category chips a navigation feature that takes the user to that heaidng with the characters
+    - Have a page dedicated to characters
+    - Have a page dedicated to items
+    - Have a page dedicated to duos
+    - Have a page on where to watch the movie
+    -->
+    <!--
+    List of characters:
+    main heroes:
+    Mario, Luigi, Peach, Rosalina , Yoshi, Daisy, Toad,
+     
+    Main villains:
+    Dry Bowser, Bowser, Bowser Jr, Megaleg, T-rex, Ruined Dragon
+
+    Side villians:
+    Birdo, Kamek, Wart, Bom-omb, Ukiki
+
+    Side characters:
+     R.O.B., General Toad, Honey Queen, Fox McCloud, Lumalee, Mr Game & Watch
+
+    List of items:
+    ? Block, Coin, Drill Mushroom, Tiny Mushroom, 1 Up Mushroom, Fire Flower, Super Mushroom, Ice Flower
+    Poison Mushroom, Super Star, Super Bell, Super Leaf, Frog Suit, Penguin Suit, Red Star
+
+    List of Duos/Rivals:
+    Mario & Luigi, Peach & Rosalina, Bowser & Bowser Jr, Yoshi & Birdo, Spike & Bom-omb, Donkey Kong & Ukiki, Toad & General Toad
+    -->
+    <header>
+        <nav>
+            <h3 style="font-weight: 800;"><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-castle preview-icon"><path d="M10 5V3"/><path d="M14 5V3"/><path d="M15 21v-3a3 3 0 0 0-6 0v3"/><path d="M18 3v8"/><path d="M18 5H6"/><path d="M22 11H2"/><path d="M22 9v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9"/><path d="M6 3v8"/></svg></a></h3>
+            <div id="nav-container">
+                <a href="char.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user preview-icon"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+                <a href="items.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box preview-icon"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></a>
+                <a href="duos.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users preview-icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></a>
+                <a href="watch.html"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clapperboard preview-icon"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg></a>
+            </div>
+        </nav>
+    </header>
+    <h1 id="catalog-title">Duos Catalog</h1>
+    <p style="margin-left: 10px;">Browse through our selection of items, click on a color you like to copy it's hex code.</p>
+
+    <!--Start Of A Container-->
+    <div class="cards-container">
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cap preview-icon"><path d="M11.04 4.017a12 12 0 00-2.631 11.101"/><path d="M5 16c3.298 0 6-3 10-3a8 8 0 016.81 3.799 1.33 1.33 0 01.19.701.5.5 0 01-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.496"/></svg>
+            <h2>Mario & Luigi</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: red;">#OG</p>
+            <p class="tags" style="background-color: red;">#Mario Bros</p>
+            <p class="tags" style="background-color: red;">#Wahoo!</p>
+            </div>
+            <p>The original who started it all. Wears a distinct shining red and blue plumber suit. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #db263b;" onclick="copyHex('#db263b')"></button>
+                <button class="color-point" style="background-color: #7e193b;" onclick="copyHex('#7e193b')""></button>
+                <button class="color-point" style="background-color: #2169ad;" onclick="copyHex('#2169ad')""></button>
+                <button class="color-point" style="background-color: #f1b791;" onclick="copyHex('#f1b791')""></button>
+                <button class="color-point" style="background-color: #c0c3cc;" onclick="copyHex('#c0c3cc')""></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="green" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cap preview-icon"><path d="M11.04 4.017a12 12 0 00-2.631 11.101"/><path d="M5 16c3.298 0 6-3 10-3a8 8 0 016.81 3.799 1.33 1.33 0 01.19.701.5.5 0 01-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.496"/></svg>
+            <h2>Peach & Rosalina</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: green;">#OG</p>
+            <p class="tags" style="background-color: green;">#Mario Bros</p>
+            <p class="tags" style="background-color: green;">#Yahoo!</p>
+            </div>
+            <p>The brother who supported Mario through everything. Wears a shining green and blue plumber suit. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #9abc15;" onclick="copyHex('#9abc15')"></button>
+                <button class="color-point" style="background-color: #335427;" onclick="copyHex('#335427')"></button>
+                <button class="color-point" style="background-color: #ffc79a;" onclick="copyHex('#ffc79a')"></button>
+                <button class="color-point" style="background-color: #05489a;" onclick="copyHex('#05489a')"></button>
+                <button class="color-point" style="background-color: #f2e9ec;" onclick="copyHex('#f2e9ec')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="pink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown preview-icon"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
+            <h2>Bowser & Bowser Jr.</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: pink;">#Peaches</p>
+            <p class="tags" style="background-color: pink">#Princess</p>
+            <p class="tags" style="background-color: pink;">#MarioCrush</p>
+            </div>
+            <p>The princess who rules the mushroom kingdom. Mario's one only <s>crush</s> friend. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #e68aa7;" onclick="copyHex('#e68aa7')"></button>
+                <button class="color-point" style="background-color: #f8c0d4;" onclick="copyHex('#f8c0d4')"></button>
+                <button class="color-point" style="background-color: #e03167;" onclick="copyHex('#e03167')"></button>
+                <button class="color-point" style="background-color: #f9c7b1;" onclick="copyHex('#f9c7b1')"></button>
+                <button class="color-point" style="background-color: #f2bd6c;" onclick="copyHex('#f2bd6c')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="pink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown preview-icon"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
+            <h2>Dry Bowser & Fury Bowser Jr.</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: pink;">#Peaches</p>
+            <p class="tags" style="background-color: pink">#Princess</p>
+            <p class="tags" style="background-color: pink;">#MarioCrush</p>
+            </div>
+            <p>The princess who rules the mushroom kingdom. Mario's one only <s>crush</s> friend. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #e68aa7;" onclick="copyHex('#e68aa7')"></button>
+                <button class="color-point" style="background-color: #f8c0d4;" onclick="copyHex('#f8c0d4')"></button>
+                <button class="color-point" style="background-color: #e03167;" onclick="copyHex('#e03167')"></button>
+                <button class="color-point" style="background-color: #f9c7b1;" onclick="copyHex('#f9c7b1')"></button>
+                <button class="color-point" style="background-color: #f2bd6c;" onclick="copyHex('#f2bd6c')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#90D5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown preview-icon"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
+            <h2>Yoshi & Birdo</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: #90D5FF;">#LongLostSister</p>
+            <p class="tags" style="background-color: #90D5FF;">#Lumas</p>
+            <p class="tags" style="background-color: #90D5FF;">#Princess</p>
+            </div>
+            <p>The long lost sister to Peach. She took care of her and the lumas. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #9cd5d6;" onclick="copyHex('#9cd5d6')"></button>
+                <button class="color-point" style="background-color: #009eb1;" onclick="copyHex('#009eb1')"></button>
+                <button class="color-point" style="background-color: #00769e;" onclick="copyHex('#00769e')"></button>
+                <button class="color-point" style="background-color: #f4a68c;" onclick="copyHex('#f4a68c')"></button>
+                <button class="color-point" style="background-color: #fadcb7;" onclick="copyHex('#fadcb7')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFB343" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown preview-icon"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
+            <h2>Spike & Bom-omb</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: #FFB343;">#ThirdSister?</p>
+            <p class="tags" style="background-color: #FFB343;">#Trequel?</p>
+            <p class="tags" style="background-color: #FFB343;">#Princess</p>
+            </div>
+            <p>A new princess appearing in the post credits. Who could she be? </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #fbdd53;" onclick="copyHex('#fbdd53')"></button>
+                <button class="color-point" style="background-color: #ecae06;" onclick="copyHex('#ecae06')"></button>
+                <button class="color-point" style="background-color: #ff7a3f;" onclick="copyHex('#ff7a3f')"></button>
+                <button class="color-point" style="background-color: #f4aa7a;" onclick="copyHex('#f4aa7a')"></button>
+                <button class="color-point" style="background-color: #b5553a;" onclick="copyHex('#b5553a')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-backpack preview-icon"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 10h8"/><path d="M8 18h8"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+            <h2>Donkey Kong & Ukiki</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: #FF6B6B;">#Mushroom</p>
+            <p class="tags" style="background-color: #FF6B6B;">#OG</p>
+            <p class="tags" style="background-color: #FF6B6B;">#UkikiFavorite</p>
+            </div>
+            <p>The mushroom who guided Mario through the start. Also Ukiki really likes his unfinshed novel. </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #e7e5e1;" onclick="copyHex('#e7e5e1')"></button>
+                <button class="color-point" style="background-color: #e13b38;" onclick="copyHex('#e13b38')"></button>
+                <button class="color-point" style="background-color: #0d6eb8;" onclick="copyHex('#0d6eb8')"></button>
+                <button class="color-point" style="background-color: #fbc342;" onclick="copyHex('#fbc342')"></button>
+                <button class="color-point" style="background-color: #794b34;" onclick="copyHex('#794b34')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+        
+        <!--Start of A Card-->
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#88E788" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-egg preview-icon"><path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12"/></svg>
+            <h2>Toad & General Toad</h2>
+            <div class="tag-container">
+            <p class="tags" style="background-color: #88E788;">#Yoshi!</p>
+            <p class="tags" style="background-color: #88E788;">#Yoshi?</p>
+            <p class="tags" style="background-color: #88E788;">#Yoshi Yoshi</p>
+            </div>
+            <p>Yoshi Yoshi Yoshi Yoshi. Yoshi? Yoshi Yoshi! Yoshi Yoshi Yoshi?! Yoshi!!! </p>
+            <div class="color-container">
+                <button class="color-point" style="background-color: #99cc47;" onclick="copyHex('#99cc47')"></button>
+                <button class="color-point" style="background-color: #48a53e;" onclick="copyHex('#48a53e')"></button>
+                <button class="color-point" style="background-color: #32c4e2;" onclick="copyHex('#32c4e2')"></button>
+                <button class="color-point" style="background-color: #e6ddd2;" onclick="copyHex('#e6ddd2')"></button>
+                <button class="color-point" style="background-color: #bd512f;" onclick="copyHex('#bd512f')"></button>
+            </div>
+        </div>
+        <!--End of A Card-->
+
+        
+    </div>
+    <!--End Of A Container-->
+
+     
+    <script src="script.js"></script>
+</body>
+</html>
