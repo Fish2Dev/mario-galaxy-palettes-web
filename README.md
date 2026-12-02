@@ -9,4 +9,4 @@ This website is a free tool to find color palettes for all your favorite things 
 AI was not used to design or code this project. Any bugs or knowledge gaps were filled with docs or forums.
 
 ##  🌐 Go check it out!
-Check it out at [insert website here]
+Check it out [here](https://fish2dev.github.io/mario-galaxy-palettes-web/)
